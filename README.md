@@ -56,3 +56,9 @@ npm run lint
 npm run check
 npm run build
 ```
+
+---
+
+## 相关独立应用
+
+- **[镜阅 Reader（rayneo-io-glassread）](https://github.com/zhangxiangkun/rayneo-io-glassread)**：独立打包的 RayNeo iO 多格式电子书阅读器（`com.glassread.txtreader`），支持 EPUB/TXT/DOCX/MD/HTML/FB2/ZIP、头控翻页与 ReadEra/Legado 直连，可与本应用同时安装互不冲突。
