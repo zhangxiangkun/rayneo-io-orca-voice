@@ -1,0 +1,13 @@
+{
+  "package": "com.orcavoice.rayneo",
+  "version": "0.1.0+1",
+  "name": "@string/app_name",
+  "lang": "system",
+  "icon": "res/app_icon.svg",
+  "permissions": ["clipboard", "network", "microphone", "camera"],
+  "networkHosts": ["127.0.0.1"],
+  "scenes": {
+    "glasses": "always",
+    "phone": "flexible"
+  }
+}
